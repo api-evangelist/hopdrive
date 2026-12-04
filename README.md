@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HopDrive is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+HopDrive provides a mobility platform that enables dealerships and service centers to offer on‑demand valet, mobile service, and shuttle logistics. By connecting customers, drivers, and service staff through a unified portal, HopDrive automates scheduling, GPS tracking, two‑way SMS updates, photo documentation, and liability insurance, helping automotive businesses increase revenue, improve customer satisfaction, and streamline operations.
+
+**Areas:** Mobility · Automotive · Logistics · Software Platform
+
+## HopDrive on APIs.io
+
+Everything profiled for HopDrive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hopdrive/](https://apis.io/providers/hopdrive/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [HopDrive API](https://apis.io/apis/hopdrive/hopdrive-api/) — HopDrive API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-03); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Hopdrive Webhooks](https://apis.io/asyncapis/hopdrive/hopdrive-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetInvoicesIdResponse](https://apis.io/schemas/hopdrive/hopdrive-get-invoices-id-response/)
+- [GetInvoicesResponse](https://apis.io/schemas/hopdrive/hopdrive-get-invoices-response/)
+- [PatchV1WebhooksIdRequest](https://apis.io/schemas/hopdrive/hopdrive-patch-v1-webhooks-id-request/)
+- [PatchV1WebhooksIdResponse](https://apis.io/schemas/hopdrive/hopdrive-patch-v1-webhooks-id-response/)
+- [PostV1WebhooksRequest](https://apis.io/schemas/hopdrive/hopdrive-post-v1-webhooks-request/)
+- [PostV1WebhooksResponse](https://apis.io/schemas/hopdrive/hopdrive-post-v1-webhooks-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hopdrive Context](https://apis.io/jsonld/hopdrive/hopdrive-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HopDrive API Rules](https://apis.io/rules/hopdrive/hopdrive-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HopDrive Domain Security](https://apis.io/security/hopdrive/hopdrive-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://hopdrive.com/)
+- [Documentation](https://api.hopdrive.com/docs/)
+- [Getting started](https://api.hopdrive.com/docs)
+- [Terms of service](https://hopdrive.com/terms-of-use)
+- [Privacy policy](https://hopdrive.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 43.1** — developing · rubric 0.30.0 · scored 2026-12-04
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 27.7 |
+
+**Agent readiness 23.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hopdrive/](https://apis.io/providers/hopdrive/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HopDrive: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/hopdrive/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
