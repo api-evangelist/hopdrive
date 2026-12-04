@@ -64,17 +64,18 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HopDrive provides a mobility platform that enables dealerships and service centers to offer on‑demand valet, mobile service, and shuttle logistics. By connecting customers, drivers, and service staff through a unified portal, HopDrive automates scheduling, GPS tracking, two‑way SMS updates, photo documentation, and liability insurance, helping automotive businesses increase revenue, improve customer satisfaction, and streamline operations.
+HopDrive provides a mobility platform that enables dealerships and service centers to offer on‑demand valet, mobile service, and shuttle rides for customers. By integrating with dealer management systems, HopDrive automates scheduling, GPS tracking, two‑way SMS updates, photo documentation, and digital signatures, delivering measurable ROI through increased service revenue and higher customer satisfaction. The service includes vetted drivers, liability insurance, and a driver portal, while offering a dealer portal for dispatch and analytics. HopDrive aims to simplify short‑distance logistics for automotive service operations.
 
-**Areas:** Mobility · Automotive · Logistics · Software Platform
+**Areas:** Automotive · Mobility · Logistics · Software Platform
 
 ## HopDrive on APIs.io
 
 Everything profiled for HopDrive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hopdrive/](https://apis.io/providers/hopdrive/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- [HopDrive API](https://apis.io/apis/hopdrive/hopdrive-api/) — HopDrive API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-03); not the provider's own document.
+- [HopDrive API](https://apis.io/apis/hopdrive/hopdrive-api-2/) — API for HopDrive mobility platform, providing endpoints for moves, appointments, locations, etc.
+- [HopDrive API](https://apis.io/apis/hopdrive/hopdrive-api/) — HopDrive API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
 
 ### Published properties
 
@@ -90,9 +91,9 @@ Event-driven and webhook contracts.
 
 The data models the API reads and writes.
 
-- [GetInvoicesIdResponse](https://apis.io/schemas/hopdrive/hopdrive-get-invoices-id-response/)
-- [GetInvoicesResponse](https://apis.io/schemas/hopdrive/hopdrive-get-invoices-response/)
-- [PatchV1WebhooksIdRequest](https://apis.io/schemas/hopdrive/hopdrive-patch-v1-webhooks-id-request/)
+- [GetLocationsIdResponse](https://apis.io/schemas/hopdrive/hopdrive-get-locations-id-response/)
+- [GetV1LocationsLocationidResponse](https://apis.io/schemas/hopdrive/hopdrive-get-v1-locations-locationid-response/)
+- [GetV1LocationsResponse](https://apis.io/schemas/hopdrive/hopdrive-get-v1-locations-response/)
 - [PatchV1WebhooksIdResponse](https://apis.io/schemas/hopdrive/hopdrive-patch-v1-webhooks-id-response/)
 - [PostV1WebhooksRequest](https://apis.io/schemas/hopdrive/hopdrive-post-v1-webhooks-request/)
 - [PostV1WebhooksResponse](https://apis.io/schemas/hopdrive/hopdrive-post-v1-webhooks-response/)
@@ -109,10 +110,11 @@ Spectral rulesets for the provider's contracts.
 
 - [HopDrive API Rules](https://apis.io/rules/hopdrive/hopdrive-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [HopDrive Authentication](https://apis.io/security/hopdrive/hopdrive-authentication/)
 - [HopDrive Domain Security](https://apis.io/security/hopdrive/hopdrive-domain-security/)
 
 ## Where to find this API
@@ -127,18 +129,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.1** — developing · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 46.8** — developing · rubric 0.27.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 64.4 |
+| Contract quality | 62.8 |
 | Contract governance | 79.1 |
-| Operational transparency | 7.1 |
-| Developer ergonomics | 28.6 |
-| Access clarity | 27.7 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 34.2 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 24.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,9 +151,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | verified |
+| Event Surface Described | unknown |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -162,14 +164,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hopdrive/](https://apis.io/providers/hopdrive/).
 
